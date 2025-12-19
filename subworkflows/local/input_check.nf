@@ -24,16 +24,16 @@ workflow INPUT_CHECK {
 def create_reads_channel(LinkedHashMap row) {
     // create meta map
     def meta = [:]
-    meta.id         = row.id
-    meta.sample         = row.sample
-    meta.flowcell         = row.flowcell
-    meta.batch         = row.batch
-    meta.kit         = row.kit
-    meta.vcf          = row.vcf ?: "$projectDir/assets/NO_FILE.vcf"
-    meta.vcf_tbi      = row.vcf_tbi ?: "$projectDir/assets/NO_FILE.vcf.tbi"
+    meta.sample       = row.sample
+    meta.batch        = row.batch
+    meta.vcf          = row.vcf 
+    meta.vcf_tbi      = row.vcf_tbi
+    meta.bam          = row.bam
+    meta.bai          = row.bai
+    
 
     // add path(s) of the reads files to the meta map
     def reads_meta = []
-        reads_meta = [ meta, row.reads ]
+        reads_meta = [ meta, row.bam ]
     return reads_meta
 }

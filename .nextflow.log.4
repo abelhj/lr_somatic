@@ -1,0 +1,221 @@
+Dec-19 13:10:41.119 [main] DEBUG nextflow.cli.Launcher - $> nextflow run ./main.nf --input ./test.csv --fasta /storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa --fasta_index /storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa.fai -profile dhslab,ris --outdir test
+Dec-19 13:10:41.254 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 24.04.4
+Dec-19 13:10:41.272 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/abelhj/.nextflow/plugins; core-plugins: nf-amazon@2.5.3,nf-azure@1.6.1,nf-cloudcache@0.4.1,nf-codecommit@0.2.1,nf-console@1.1.3,nf-ga4gh@1.3.0,nf-google@1.13.2-patch1,nf-tower@1.9.1,nf-wave@1.4.2-patch1
+Dec-19 13:10:41.286 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-19 13:10:41.287 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-19 13:10:41.290 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-19 13:10:41.303 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-19 13:10:41.325 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config
+Dec-19 13:10:41.327 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config
+Dec-19 13:10:41.353 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/abelhj/.nextflow/secrets/store.json
+Dec-19 13:10:41.356 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@60f2e0bd] - activable => nextflow.secret.LocalSecretsProvider@60f2e0bd
+Dec-19 13:10:41.380 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `dhslab,ris`
+Dec-19 13:10:43.515 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, denbi_qbic, alice, mjolnir_globe, uppmax, giga, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, ris, vai, czbiohub_aws, jax, roslin, iris, tes, scw, unc_longleaf, tigem, tubingen_apg, dhslab, apollo, ipop_up, vsc_calcua, pdc_kth, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, pawsey_nimbus, rki, ucl_myriad, utd_ganymede, charliecloud, fred_hutch, seattlechildrens, icr_davros, ceres, munin, arm, rosalind, hasta, cfc, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, biohpc_gen, shifter, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, wustl_htcf, arcc, ceci_dragon2, imperial, maestro, leylab, software_license, cannon, genotoul, nci_gadi, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, kaust, alliance_canada, mpcdf, leicester, vsc_ugent, stub, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, computerome, ucd_sonic, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, einstein, ethz_euler, m3c, imb, ucl_cscluster, tuos_stanage, azurebatch, seadragon, crukmi, csiro_petrichor, qmul_apocrita, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, pe2, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, hki_genie, debug, genouest, cbe, unsw_katana, utd_juno, phoenix, gitpod, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, aws_tower, binac, fsu_draco]
+Dec-19 13:10:43.564 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Dec-19 13:10:43.579 [main] DEBUG nextflow.cli.CmdRun - Launching `./main.nf` [scruffy_wozniak] DSL2 - revision: 841284a94a
+Dec-19 13:10:43.580 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-19 13:10:43.581 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-19 13:10:43.631 [main] DEBUG nextflow.Session - Session UUID: d0b95524-33ae-41d0-b737-748aa637b84b
+Dec-19 13:10:43.632 [main] DEBUG nextflow.Session - Run name: scruffy_wozniak
+Dec-19 13:10:43.632 [main] DEBUG nextflow.Session - Executor pool size: 32
+Dec-19 13:10:43.639 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-19 13:10:43.644 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Dec-19 13:10:43.660 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 24.04.4 build 5917
+  Created: 01-08-2024 07:05 UTC (02:05 CDT)
+  System: Linux 4.18.0-477.27.1.el8_8.x86_64
+  Runtime: Groovy 4.0.21 on OpenJDK 64-Bit Server VM 17.0.15-internal+0-adhoc..src
+  Encoding: UTF-8 (ANSI_X3.4-1968)
+  Process: 4455@compute1-exec-350.ris.wustl.edu [172.17.0.2]
+  CPUs: 32 - Mem: 4 GB (539.1 MB) - Swap: 1024 MB (780.9 MB)
+Dec-19 13:10:43.703 [main] DEBUG nextflow.Session - Work-dir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work [nfs]
+Dec-19 13:10:43.749 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-19 13:10:43.758 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Dec-19 13:10:43.819 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-19 13:10:43.828 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 33; maxThreads: 1000
+Dec-19 13:10:43.939 [main] DEBUG nextflow.Session - Session start
+Dec-19 13:10:43.941 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/test/pipeline_info/execution_trace_2025-12-19_13-10-43.txt
+Dec-19 13:10:43.950 [main] DEBUG nextflow.Session - Using default localLib path: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib
+Dec-19 13:10:43.955 [main] DEBUG nextflow.Session - Adding to the classpath library: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib
+Dec-19 13:10:43.956 [main] DEBUG nextflow.Session - Adding to the classpath library: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib/nfcore_external_java_deps.jar
+Dec-19 13:10:44.808 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-19 13:10:44.855 [main] INFO  nextflow.Nextflow - 
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/wgsnano v1.0dev[0m
+-[2m----------------------------------------------------[0m-
+[1mCore Nextflow options[0m
+  [0;34mrunName    : [0;32mscruffy_wozniak[0m
+  [0;34mlaunchDir  : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic[0m
+  [0;34mworkDir    : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work[0m
+  [0;34mprojectDir : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic[0m
+  [0;34muserName   : [0;32mabelhj[0m
+  [0;34mprofile    : [0;32mdhslab,ris[0m
+  [0;34mconfigFiles: [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config[0m
+
+[1mInput/output options[0m
+  [0;34minput      : [0;32m./test.csv[0m
+  [0;34moutdir     : [0;32mtest[0m
+
+[1mReference genome options[0m
+  [0;34mfasta      : [0;32m/storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa[0m
+  [0;34mfasta_index: [0;32m/storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa.fai[0m
+
+[1mMax job request options[0m
+  [0;34mmax_cpus   : [0;32m28[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+If you use nf-core/wgsnano for your analysis please cite:
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/wgsnano/blob/master/CITATIONS.md
+-[2m----------------------------------------------------[0m-
+Dec-19 13:10:44.949 [main] WARN  nextflow.Nextflow - Found unexpected parameters:
+* --chromoseq_genes_cnv: /storage2/fs1/dspencer/Active/spencerlab/abelhj/Wakhan/src/annotations/chromoseq.gene_bodies.bed
+* --trf: /storage2/fs1/dspencer/Active/spencerlab/abelhj/pacbio/Severus/vntrs/human_GRCh38_no_alt_analysis_set.trf.bed.gz
+* --severus_pon: /storage2/fs1/dspencer/Active/spencerlab/abelhj/pacbio/Severus/pon/PoN_1000G_hg38.tsv.gz
+* --cytobands: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/hg38.cytoBandIdeo.bed.gz
+* --bnd_ins: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/BND_INS_Filter.bed.gz
+* --chromoseq_sv_genes: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_sv_genes.bed.gz
+* --chromoseq_hotspots: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_hotspot.vcf.gz
+* --chromoseq_genes: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_genes.bed.gz
+* --custom_annotations: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_custom_annotations.vcf.gz
+* --vep_cache: /storage2/fs1/dspencer/Active/spencerlab/refdata/hg38/VEP113_cache
+* --publish_sorted_bam: false
+* --run_whatshap: true
+Dec-19 13:10:44.950 [main] INFO  nextflow.Nextflow - - [2mIgnore this warning: params.schema_ignore_params = "chromoseq_genes_cnv,trf,severus_pon,cytobands,bnd_ins,chromoseq_sv_genes,chromoseq_hotspots,chromoseq_genes,custom_annotations,vep_cache,publish_sorted_bam,run_whatshap" [0m
+Dec-19 13:10:46.292 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK
+Dec-19 13:10:46.295 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:SAMPLESHEET_CHECK` matches process NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK
+Dec-19 13:10:46.306 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-19 13:10:46.306 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-19 13:10:46.315 [main] DEBUG nextflow.executor.Executor - [warm up] executor > lsf
+Dec-19 13:10:46.320 [main] DEBUG n.processor.TaskPollingMonitor - Creating task monitor for executor 'lsf' > capacity: 6; pollInterval: 5s; dumpInterval: 5m 
+Dec-19 13:10:46.322 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: lsf)
+Dec-19 13:10:46.324 [main] DEBUG n.executor.AbstractGridExecutor - Creating executor 'lsf' > queue-stat-interval: 1m
+Dec-19 13:10:46.327 [main] DEBUG nextflow.executor.LsfExecutor - [LSF] Detected lsf.conf LSF_UNIT_FOR_LIMITS=MB
+Dec-19 13:10:46.327 [main] DEBUG nextflow.executor.LsfExecutor - [LSF] Detected lsf.conf LSB_JOB_MEMLIMIT=Y (true)
+Dec-19 13:10:46.438 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG
+Dec-19 13:10:46.444 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_2cfae28e349ffa1d: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WAKHAN_HAPCORRECT.nf
+  Script_bb01d5654591087b: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/POST_CLAIR3.nf
+  Script_f6e2cdee314c77e1: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/PB_CPG.nf
+  Script_6f3f597be2ab05b5: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_RM_TAG.nf
+  Script_247a1257fc81b956: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../subworkflows/local/input_check.nf
+  Script_494cacdb360aa96c: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WAKHAN_CNA.nf
+  Script_a01b9dc3b90d68e3: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_SORT.nf
+  Script_52fd4e2ccd82d6cc: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_INDEX.nf
+  Script_7e2f2f0d8042f80e: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/main.nf
+  Script_5514cd673ef02078: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/DEEPSOMATIC_LUMOS.nf
+  Script_a6074a6d85639150: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SEVERUS.nf
+  Script_d40cd0ed229cc062: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_STATS.nf
+  Script_8c50cadb0b4940ab: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/ANNOTATE_VARIANTS.nf
+  Script_dc576499bdaf05f8: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/nf-core/custom/dumpsoftwareversions/main.nf
+  Script_35c5b73295ca6ccd: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/MULTIQC.nf
+  Script_f2429206774fcdcd: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/LONGPHASE.nf
+  Script_de7bab9496cd0841: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/lr_somatic.nf
+  Script_f9f7f546ddea2ab9: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/CLAIR3.nf
+  Script_eb3d405fce98c9b3: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/POST_DEEPSOMATIC.nf
+  Script_47b2a15c5e209d63: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/MOSDEPTH.nf
+  Script_9c40d1377d878ef8: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/HAPLOTAG.nf
+  Script_de41ce9c1412c986: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WHATSHAP.nf
+  Script_8873e95b76490d69: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../subworkflows/local/../../modules/local/samplesheet_check.nf
+  Script_6a7eba1798bc3137: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/DEEPVARIANT.nf
+Dec-19 13:10:46.444 [main] DEBUG nextflow.Session - Session aborted -- Cause: Process `NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG` declares 1 input channel but 3 were specified
+Dec-19 13:10:46.460 [main] DEBUG nextflow.Session - The following nodes are still active:
+  [operator] splitCsv
+  [operator] map
+  [operator] mix
+  [operator] map
+  [operator] map
+  [operator] map
+
+Dec-19 13:10:46.464 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: lsf) - terminating tasks monitor poll loop
+Dec-19 13:10:46.465 [main] ERROR nextflow.cli.Launcher - Process `NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG` declares 1 input channel but 3 were specified
+nextflow.exception.ScriptRuntimeException: Process `NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG` declares 1 input channel but 3 were specified
+	at nextflow.script.ProcessDef.run(ProcessDef.groovy:175)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:103)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:391)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:330)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_de7bab9496cd0841$_runScript_closure1$_closure3.doCall(Script_de7bab9496cd0841:108)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:279)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:204)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:188)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:103)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:391)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:330)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_7e2f2f0d8042f80e$_runScript_closure1$_closure3.doCall(Script_7e2f2f0d8042f80e:43)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:279)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:204)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:188)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at nextflow.script.ComponentDef.invoke_o(ComponentDef.groovy:40)
+	at nextflow.script.WorkflowBinding.invokeMethod(WorkflowBinding.groovy:103)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:651)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeOnDelegationObjects(ClosureMetaClass.java:391)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:330)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_7e2f2f0d8042f80e$_runScript_closure2$_closure4.doCall(Script_7e2f2f0d8042f80e:59)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:279)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:204)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:188)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.script.BaseScript.run0(BaseScript.groovy:198)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.script.BaseScript.run(BaseScript.groovy:209)
+	at nextflow.script.ScriptParser.runScript(ScriptParser.groovy:236)
+	at nextflow.script.ScriptRunner.run(ScriptRunner.groovy:243)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:138)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:372)
+	at nextflow.cli.Launcher.run(Launcher.groovy:503)
+	at nextflow.cli.Launcher.main(Launcher.groovy:657)

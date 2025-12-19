@@ -1,0 +1,76 @@
+<!--
+  ~ Copyright 2013-2024, Seqera Labs
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<html>
+<head>
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1, maximum-scale=1">
+</head>
+<body>
+<pre class="mermaid" style="text-align: center;">
+flowchart TB
+    subgraph " "
+    v0["Channel.fromPath"]
+    v7["samplesheet"]
+    v17["reference_fasta"]
+    v18["reference_fasta_index"]
+    v23["reference_fasta"]
+    v24["reference_fasta_index"]
+    end
+    subgraph " "
+    v1["ch_multiqc_config"]
+    v13["ch_phased_vcf"]
+    v15["ch_inputs"]
+    v20[" "]
+    v21[" "]
+    v26[" "]
+    v28["ch_versions"]
+    end
+    subgraph NFCORE_WGSPACBIO
+    subgraph WGSPACBIO
+    subgraph INPUT_CHECK
+    v8([SAMPLESHEET_CHECK])
+    v9(( ))
+    v11(( ))
+    end
+    v19([CLAIR3])
+    v25([DEEPSOMATIC_LUMOS])
+    end
+    end
+    v0 --> v1
+    v7 --> v8
+    v8 --> v9
+    v8 --> v11
+    v9 --> v13
+    v9 --> v15
+    v17 --> v19
+    v18 --> v19
+    v9 --> v19
+    v19 --> v21
+    v19 --> v20
+    v19 --> v11
+    v23 --> v25
+    v24 --> v25
+    v9 --> v25
+    v25 --> v26
+    v25 --> v11
+    v11 --> v28
+
+</pre>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true });
+</script>
+</body>
+</html>

@@ -19,9 +19,8 @@ process DEEPSOMATIC_LUMOS {
     script:
     """
       
-        ds_parallel_tumor_only.sh ${meta.sample}.sorted.bam $reference_fasta ${meta.sample}_deepsomatic_out ${meta.sample}
-        echo "hello"
-        echo "hi"
+        ds_parallel_tumor_only_ont.sh ${meta.sample}.haplotagged.rmtag.bam $reference_fasta ${meta.sample}_deepsomatic_out ${meta.sample}
+
     cat <<-END_VERSIONS > versions.yml
     "${task.process}":
         deepsomatic: \$(/opt/deepvariant/bin/deepsomatic/run_deepsomatic --version | grep version )

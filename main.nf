@@ -34,13 +34,13 @@ WorkflowMain.initialise(workflow, params, log)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { WGSPACBIO } from './workflows/wgspacbio'
+include { LR_SOMATIC } from './workflows/lr_somatic'
 
 //
 // WORKFLOW: Run main nf-core/wgsnano analysis pipeline
 //
-workflow NFCORE_WGSPACBIO {
-    WGSPACBIO ()
+workflow NFCORE_LR_SOMATIC {
+    LR_SOMATIC ()
     // Emit for testing purpose
     // emit: WGSNANO.out
 }
@@ -56,7 +56,7 @@ workflow NFCORE_WGSPACBIO {
 // See: https://github.com/nf-core/rnaseq/issues/619
 //
 workflow {
-    NFCORE_WGSPACBIO ()
+    NFCORE_LR_SOMATIC ()
     // Emit for testing purpose
     // emit: NFCORE_WGSNANO.out.view()
 }

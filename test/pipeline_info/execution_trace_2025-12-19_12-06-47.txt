@@ -1,0 +1,2 @@
+task_id	hash	native_id	name	status	exit	submit	duration	realtime	%cpu	peak_rss	peak_vmem	rchar	wchar
+1	7a/56377e	491482	NFCORE_WGSPACBIO:WGSPACBIO:INPUT_CHECK:SAMPLESHEET_CHECK (test.csv)	COMPLETED	0	2025-12-19 12:06:50.089	34.6s	94ms	57.7%	2.9 MB	3.8 MB	596 KB	1.5 KB

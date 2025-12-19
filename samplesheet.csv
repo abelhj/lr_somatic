@@ -1,2 +1,2 @@
-id,sample,flowcell,reads,batch,kit
-run_1,sample_1,flowcell1,/storage1/fs1/timley/Active/aml_ppg/analysis/longread/incoming/0927274/SMRTcell1/hifi_reads/m84081_231103_200509_s2.hifi_reads.bc2073.bam,20221220,LSK114
+../batch_120112025/C18_0541-ont/C18_0541-ont.haplotagged.bam,../batch_120112025/C18_0541-ont/C18_0541-ont.phased.vcf.gz
+../batch_120112025/C21_1007-ont/C21_1007-ont.haplotagged.bam,../batch_120112025/C21_1007-ont/C21_1007-ont.phased.vcf.gz

@@ -1,0 +1,190 @@
+Dec-19 13:21:51.316 [main] DEBUG nextflow.cli.Launcher - $> nextflow run ./main.nf --input ./test.csv --fasta /storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa --fasta_index /storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa.fai -profile dhslab,ris --outdir batch0219
+Dec-19 13:21:51.471 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 24.04.4
+Dec-19 13:21:51.500 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/abelhj/.nextflow/plugins; core-plugins: nf-amazon@2.5.3,nf-azure@1.6.1,nf-cloudcache@0.4.1,nf-codecommit@0.2.1,nf-console@1.1.3,nf-ga4gh@1.3.0,nf-google@1.13.2-patch1,nf-tower@1.9.1,nf-wave@1.4.2-patch1
+Dec-19 13:21:51.518 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Dec-19 13:21:51.519 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Dec-19 13:21:51.523 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Dec-19 13:21:51.536 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Dec-19 13:21:51.562 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config
+Dec-19 13:21:51.564 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config
+Dec-19 13:21:51.593 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/abelhj/.nextflow/secrets/store.json
+Dec-19 13:21:51.611 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@7ed9ae94] - activable => nextflow.secret.LocalSecretsProvider@7ed9ae94
+Dec-19 13:21:51.625 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `dhslab,ris`
+Dec-19 13:21:53.869 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [bih, cfc_dev, uzl_omics, ifb_core, embl_hd, denbi_qbic, alice, mjolnir_globe, uppmax, giga, incliva, ilifu, ki_luria, uge, icr_alma, rosalind_uge, lugh, mccleary, unibe_ibu, ris, vai, czbiohub_aws, jax, roslin, iris, tes, scw, unc_longleaf, tigem, tubingen_apg, dhslab, apollo, ipop_up, vsc_calcua, pdc_kth, ceci_nic5, ccga_cau, humantechnopole, stjude, daisybio, eddie, medair, biowulf, bi, bigpurple, adcra, cedars, pawsey_setonix, vsc_kul_uhasselt, pawsey_nimbus, rki, ucl_myriad, utd_ganymede, charliecloud, fred_hutch, seattlechildrens, icr_davros, ceres, munin, arm, rosalind, hasta, cfc, uzh, shu_bmrc, ebi_codon_slurm, ebc, ccga_dx, crick, ku_sund_danhead, marvin, lrz_cm4, biohpc_gen, shifter, mana, mamba, york_viking, unc_lccc, wehi, awsbatch, wustl_htcf, arcc, ceci_dragon2, imperial, maestro, leylab, software_license, cannon, genotoul, nci_gadi, abims, eva_grace, janelia, nu_genomics, googlebatch, oist, sahmri, kaust, alliance_canada, mpcdf, leicester, vsc_ugent, stub, create, sage, cambridge, jex, podman, ebi_codon, cheaha, xanadu, nyu_hpc, test, marjorie, computerome, ucd_sonic, seg_globe, mssm, sanger, dkfz, bluebear, pasteur, einstein, ethz_euler, m3c, imb, ucl_cscluster, tuos_stanage, azurebatch, seadragon, crukmi, csiro_petrichor, qmul_apocrita, docker, engaging, gis, hypatia, psmn, eva, unity, cropdiversityhpc, nygc, fgcz, conda, crg, singularity, mpcdf_viper, pe2, dirac, self_hosted_runner, tufts, uw_hyak_pedslabs, binac2, hki_genie, debug, genouest, cbe, unsw_katana, utd_juno, phoenix, gitpod, seawulf, uod_hpc, fub_curta, lovelace, uct_hpc, aws_tower, binac, fsu_draco]
+Dec-19 13:21:53.911 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Dec-19 13:21:53.927 [main] DEBUG nextflow.cli.CmdRun - Launching `./main.nf` [modest_sax] DSL2 - revision: 841284a94a
+Dec-19 13:21:53.928 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Dec-19 13:21:53.929 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Dec-19 13:21:53.980 [main] DEBUG nextflow.Session - Session UUID: 106913db-ee94-41c1-b710-1981aa3a42bd
+Dec-19 13:21:53.981 [main] DEBUG nextflow.Session - Run name: modest_sax
+Dec-19 13:21:53.981 [main] DEBUG nextflow.Session - Executor pool size: 32
+Dec-19 13:21:53.988 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Dec-19 13:21:53.993 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Dec-19 13:21:54.009 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 24.04.4 build 5917
+  Created: 01-08-2024 07:05 UTC (02:05 CDT)
+  System: Linux 4.18.0-477.27.1.el8_8.x86_64
+  Runtime: Groovy 4.0.21 on OpenJDK 64-Bit Server VM 17.0.15-internal+0-adhoc..src
+  Encoding: UTF-8 (UTF-8)
+  Process: 7@compute1-exec-348.ris.wustl.edu [172.17.0.4]
+  CPUs: 32 - Mem: 3.9 GB (3.5 GB) - Swap: 1024 MB (613.4 MB)
+Dec-19 13:21:54.045 [main] DEBUG nextflow.Session - Work-dir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work [nfs]
+Dec-19 13:21:54.081 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Dec-19 13:21:54.090 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Dec-19 13:21:54.146 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Dec-19 13:21:54.155 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 33; maxThreads: 1000
+Dec-19 13:21:54.270 [main] DEBUG nextflow.Session - Session start
+Dec-19 13:21:54.272 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow started -- trace file: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/batch0219/pipeline_info/execution_trace_2025-12-19_13-21-53.txt
+Dec-19 13:21:54.286 [main] DEBUG nextflow.Session - Using default localLib path: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib
+Dec-19 13:21:54.291 [main] DEBUG nextflow.Session - Adding to the classpath library: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib
+Dec-19 13:21:54.292 [main] DEBUG nextflow.Session - Adding to the classpath library: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/lib/nfcore_external_java_deps.jar
+Dec-19 13:21:55.110 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Dec-19 13:21:55.162 [main] INFO  nextflow.Nextflow - 
+
+-[2m----------------------------------------------------[0m-
+                                        [0;32m,--.[0;30m/[0;32m,-.[0m
+[0;34m        ___     __   __   __   ___     [0;32m/,-._.--~'[0m
+[0;34m  |\ | |__  __ /  ` /  \ |__) |__         [0;33m}  {[0m
+[0;34m  | \| |       \__, \__/ |  \ |___     [0;32m\`-._,-`-,[0m
+                                        [0;32m`._,._,'[0m
+[0;35m  nf-core/wgsnano v1.0dev[0m
+-[2m----------------------------------------------------[0m-
+[1mCore Nextflow options[0m
+  [0;34mrunName    : [0;32mmodest_sax[0m
+  [0;34mlaunchDir  : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic[0m
+  [0;34mworkDir    : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work[0m
+  [0;34mprojectDir : [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic[0m
+  [0;34muserName   : [0;32mabelhj[0m
+  [0;34mprofile    : [0;32mdhslab,ris[0m
+  [0;34mconfigFiles: [0;32m/storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/nextflow.config[0m
+
+[1mInput/output options[0m
+  [0;34minput      : [0;32m./test.csv[0m
+  [0;34moutdir     : [0;32mbatch0219[0m
+
+[1mReference genome options[0m
+  [0;34mfasta      : [0;32m/storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa[0m
+  [0;34mfasta_index: [0;32m/storage1/fs1/dspencer/Active/spencerlab/mohamed/ref_data/genomes/hg38/BWAIndex/all_sequences.fa.fai[0m
+
+[1mMax job request options[0m
+  [0;34mmax_cpus   : [0;32m28[0m
+
+!! Only displaying parameters that differ from the pipeline defaults !!
+-[2m----------------------------------------------------[0m-
+If you use nf-core/wgsnano for your analysis please cite:
+
+* The nf-core framework
+  https://doi.org/10.1038/s41587-020-0439-x
+
+* Software dependencies
+  https://github.com/nf-core/wgsnano/blob/master/CITATIONS.md
+-[2m----------------------------------------------------[0m-
+Dec-19 13:21:55.261 [main] WARN  nextflow.Nextflow - Found unexpected parameters:
+* --chromoseq_genes_cnv: /storage2/fs1/dspencer/Active/spencerlab/abelhj/Wakhan/src/annotations/chromoseq.gene_bodies.bed
+* --trf: /storage2/fs1/dspencer/Active/spencerlab/abelhj/pacbio/Severus/vntrs/human_GRCh38_no_alt_analysis_set.trf.bed.gz
+* --severus_pon: /storage2/fs1/dspencer/Active/spencerlab/abelhj/pacbio/Severus/pon/PoN_1000G_hg38.tsv.gz
+* --cytobands: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/hg38.cytoBandIdeo.bed.gz
+* --bnd_ins: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/BND_INS_Filter.bed.gz
+* --chromoseq_sv_genes: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_sv_genes.bed.gz
+* --chromoseq_hotspots: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_hotspot.vcf.gz
+* --chromoseq_genes: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_genes.bed.gz
+* --custom_annotations: /storage1/fs1/timley/Active/aml_ppg/tmp/abelhj/spencerlab/cle-chromoseq/assets/data/blood_cancer_files/chromoseq_custom_annotations.vcf.gz
+* --vep_cache: /storage2/fs1/dspencer/Active/spencerlab/refdata/hg38/VEP113_cache
+* --publish_sorted_bam: false
+* --run_whatshap: true
+Dec-19 13:21:55.262 [main] INFO  nextflow.Nextflow - - [2mIgnore this warning: params.schema_ignore_params = "chromoseq_genes_cnv,trf,severus_pon,cytobands,bnd_ins,chromoseq_sv_genes,chromoseq_hotspots,chromoseq_genes,custom_annotations,vep_cache,publish_sorted_bam,run_whatshap" [0m
+Dec-19 13:21:56.668 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withLabel:process_single` matches labels `process_single` for process with name NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK
+Dec-19 13:21:56.670 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:SAMPLESHEET_CHECK` matches process NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK
+Dec-19 13:21:56.680 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-19 13:21:56.680 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-19 13:21:56.695 [main] DEBUG nextflow.executor.Executor - [warm up] executor > lsf
+Dec-19 13:21:56.702 [main] DEBUG n.processor.TaskPollingMonitor - Creating task monitor for executor 'lsf' > capacity: 6; pollInterval: 5s; dumpInterval: 5m 
+Dec-19 13:21:56.704 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: lsf)
+Dec-19 13:21:56.706 [main] DEBUG n.executor.AbstractGridExecutor - Creating executor 'lsf' > queue-stat-interval: 1m
+Dec-19 13:21:56.709 [main] DEBUG nextflow.executor.LsfExecutor - [LSF] Detected lsf.conf LSF_UNIT_FOR_LIMITS=MB
+Dec-19 13:21:56.710 [main] DEBUG nextflow.executor.LsfExecutor - [LSF] Detected lsf.conf LSB_JOB_MEMLIMIT=Y (true)
+Dec-19 13:21:56.832 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withLabel:process_medium` matches labels `process_medium` for process with name NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG
+Dec-19 13:21:56.839 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-19 13:21:56.840 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-19 13:21:56.857 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withLabel:process_xtra_high` matches labels `process_xtra_high` for process with name NFCORE_LR_SOMATIC:LR_SOMATIC:DEEPSOMATIC_LUMOS
+Dec-19 13:21:56.858 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:DEEPSOMATIC_LUMOS` matches process NFCORE_LR_SOMATIC:LR_SOMATIC:DEEPSOMATIC_LUMOS
+Dec-19 13:21:56.863 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: lsf
+Dec-19 13:21:56.863 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'lsf'
+Dec-19 13:21:56.868 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: HAPLOTAG, SAMPLESHEET_CHECK, SAMTOOLS_RM_TAG, DEEPSOMATIC_LUMOS, MULTIQC, WAKHAN_HAPCORRECT, NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG, SEVERUS, CLAIR3, SAMTOOLS_SORT, WHATSHAP, NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK, MOSDEPTH, POST_CLAIR3, CUSTOM_DUMPSOFTWAREVERSIONS, DEEPVARIANT, LONGPHASE, POST_DEEPSOMATIC, WAKHAN_CNA, ANNOTATE_VARIANTS, PB_CPG, SAMTOOLS_INDEX, SAMTOOLS_STATS, NFCORE_LR_SOMATIC:LR_SOMATIC:DEEPSOMATIC_LUMOS
+Dec-19 13:21:56.895 [main] WARN  nextflow.Session - There's no process matching config selector: DORADO_BASECALLER
+Dec-19 13:21:56.896 [main] WARN  nextflow.Session - There's no process matching config selector: FAST5_TO_POD5
+Dec-19 13:21:56.896 [main] WARN  nextflow.Session - There's no process matching config selector: MERGE_BASECALL_ID
+Dec-19 13:21:56.896 [main] WARN  nextflow.Session - There's no process matching config selector: DORADO_BASECALL_SUMMARY
+Dec-19 13:21:56.896 [main] WARN  nextflow.Session - There's no process matching config selector: PYCOQC
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: MERGE_BASECALL_SAMPLE
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: DORADO_ALIGNER
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: PBMM2_ALIGNER
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: PEPPER
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: PHASE
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: DEEPSOMATIC -- Did you mean: POST_DEEPSOMATIC?
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: MODKIT
+Dec-19 13:21:56.897 [main] WARN  nextflow.Session - There's no process matching config selector: MODKIT_TO_BW
+Dec-19 13:21:56.899 [main] DEBUG nextflow.Session - Igniting dataflow network (7)
+Dec-19 13:21:56.905 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK
+Dec-19 13:21:56.906 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG
+Dec-19 13:21:56.906 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > NFCORE_LR_SOMATIC:LR_SOMATIC:DEEPSOMATIC_LUMOS
+Dec-19 13:21:56.907 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_2cfae28e349ffa1d: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WAKHAN_HAPCORRECT.nf
+  Script_bb01d5654591087b: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/POST_CLAIR3.nf
+  Script_abdda86b640d9151: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_RM_TAG.nf
+  Script_f6e2cdee314c77e1: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/PB_CPG.nf
+  Script_247a1257fc81b956: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../subworkflows/local/input_check.nf
+  Script_4d9ddf5fdd79ac59: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/lr_somatic.nf
+  Script_494cacdb360aa96c: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WAKHAN_CNA.nf
+  Script_a01b9dc3b90d68e3: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_SORT.nf
+  Script_52fd4e2ccd82d6cc: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_INDEX.nf
+  Script_7e2f2f0d8042f80e: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/main.nf
+  Script_5514cd673ef02078: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/DEEPSOMATIC_LUMOS.nf
+  Script_a6074a6d85639150: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SEVERUS.nf
+  Script_8c50cadb0b4940ab: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/ANNOTATE_VARIANTS.nf
+  Script_d40cd0ed229cc062: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/SAMTOOLS_STATS.nf
+  Script_dc576499bdaf05f8: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/nf-core/custom/dumpsoftwareversions/main.nf
+  Script_35c5b73295ca6ccd: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/MULTIQC.nf
+  Script_f2429206774fcdcd: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/LONGPHASE.nf
+  Script_f9f7f546ddea2ab9: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/CLAIR3.nf
+  Script_eb3d405fce98c9b3: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/POST_DEEPSOMATIC.nf
+  Script_47b2a15c5e209d63: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/MOSDEPTH.nf
+  Script_9c40d1377d878ef8: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/HAPLOTAG.nf
+  Script_de41ce9c1412c986: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/WHATSHAP.nf
+  Script_8873e95b76490d69: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../subworkflows/local/../../modules/local/samplesheet_check.nf
+  Script_6a7eba1798bc3137: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/./workflows/../modules/local/DEEPVARIANT.nf
+Dec-19 13:21:56.908 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Dec-19 13:21:56.908 [main] DEBUG nextflow.Session - Session await
+Dec-19 13:21:57.246 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK (test.csv) > jobId: 492763; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/e6/3f6ff2944bc244299acc716bb69c03
+Dec-19 13:21:57.246 [Task submitter] INFO  nextflow.Session - [e6/3f6ff2] Submitted process > NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK (test.csv)
+Dec-19 13:22:31.718 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[jobId: 492763; id: 1; name: NFCORE_LR_SOMATIC:LR_SOMATIC:INPUT_CHECK:SAMPLESHEET_CHECK (test.csv); status: COMPLETED; exit: 0; error: -; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/e6/3f6ff2944bc244299acc716bb69c03 started: 1766172121739; exited: 2025-12-19T19:22:03.558070997Z; ]
+Dec-19 13:22:31.719 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Dec-19 13:22:31.750 [Actor Thread 31] WARN  nextflow.processor.TaskProcessor - Input tuple does not match tuple declaration in process `NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG` -- offending value: [[sample:C21_1007-ont], /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/ball/batch_120112025/batch_120112025/C21_1007-ont/C21_1007-ont.haplotagged.bam, /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/ball/batch_120112025/batch_120112025/C21_1007-ont/C21_1007-ont.haplotagged.bam.bai]
+Dec-19 13:22:31.754 [TaskFinalizer-1] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=96; workQueue=LinkedBlockingQueue[10000]; allowCoreThreadTimeout=false
+Dec-19 13:22:31.887 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (2) > jobId: 492770; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/fd/15d3339e06b73348b2742258b978e3
+Dec-19 13:22:31.888 [Task submitter] INFO  nextflow.Session - [fd/15d333] Submitted process > NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (2)
+Dec-19 13:22:31.988 [Task submitter] DEBUG nextflow.executor.GridTaskHandler - [LSF] submitted process NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (1) > jobId: 492771; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/0f/a83b2545934b9d2621cb57613326f3
+Dec-19 13:22:31.988 [Task submitter] INFO  nextflow.Session - [0f/a83b25] Submitted process > NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (1)
+Dec-19 13:27:01.719 [Task monitor] DEBUG n.processor.TaskPollingMonitor - !! executor lsf > tasks to be completed: 2 -- submitted tasks are shown below
+~> TaskHandler[jobId: 492770; id: 3; name: NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (2); status: RUNNING; exit: -; error: -; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/fd/15d3339e06b73348b2742258b978e3 started: 1766172186715; exited: -; ]
+~> TaskHandler[jobId: 492771; id: 2; name: NFCORE_LR_SOMATIC:LR_SOMATIC:SAMTOOLS_RM_TAG (1); status: RUNNING; exit: -; error: -; workDir: /storage2/fs1/dspencer/Active/spencerlab/abelhj/ont/lr_somatic/work/0f/a83b2545934b9d2621cb57613326f3 started: 1766172186741; exited: -; ]
+Dec-19 13:30:49.646 [SIGINT handler] DEBUG nextflow.Session - Session aborted -- Cause: SIGINT
+Dec-19 13:30:49.662 [SIGINT handler] DEBUG nextflow.Session - The following nodes are still active:
+[process] NFCORE_LR_SOMATIC:LR_SOMATIC:DEEPSOMATIC_LUMOS
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: reference_fasta
+  port 2: (value) bound ; channel: reference_fasta_index
+  port 3: (cntrl) -     ; channel: $
+
+Dec-19 13:30:49.664 [main] DEBUG nextflow.Session - Session await > all processes finished
+Dec-19 13:30:49.664 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: lsf) - terminating tasks monitor poll loop
+Dec-19 13:30:49.664 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Dec-19 13:30:49.668 [main] INFO  nextflow.Nextflow - -[0;35m[nf-core/wgsnano][0;31m Pipeline completed with errors[0m-
+Dec-19 13:30:49.671 [main] WARN  n.processor.TaskPollingMonitor - Killing running tasks (2)
+Dec-19 13:30:49.705 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=1; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=2; succeedDuration=57ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=2; peakCpus=12; peakMemory=72 GB; ]
+Dec-19 13:30:49.705 [main] DEBUG nextflow.trace.TraceFileObserver - Workflow completed -- saving trace file
+Dec-19 13:30:49.707 [main] DEBUG nextflow.trace.ReportObserver - Workflow completed -- rendering execution report
+Dec-19 13:30:50.218 [main] DEBUG nextflow.trace.TimelineObserver - Workflow completed -- rendering execution timeline
+Dec-19 13:30:50.307 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Dec-19 13:30:50.332 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

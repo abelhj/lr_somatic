@@ -22,7 +22,7 @@ process CLAIR3 {
     script:
     """
         run_clair3.sh \
-        --bam_fn=${meta.sample}.sorted.bam \
+        --bam_fn=${meta.sample}.haplotagged.bam \
         --ref_fn=$reference_fasta \
         --threads=12 \
         --platform="hifi" \
